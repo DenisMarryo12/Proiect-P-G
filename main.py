@@ -7,4 +7,7 @@ print(connection)
 result=connection.execute(text("SELECT * from Countries"))
 for row in result:
     print(row)
-    
+
+
+
+# commmmmm
